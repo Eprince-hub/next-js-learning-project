@@ -11,11 +11,11 @@
   "dependencies": {
     "@emotion/babel-plugin": "^11.3.0",
     "@emotion/react": "^11.4.1",
-    "next": "11.1.2",
+    "next": "15.5.18",
     "react": "17.0.2",
     "react-dom": "17.0.2",
     "react-slideshow-image": "^3.5.1",
-    "sharp": "^0.29.1"
+    "sharp": "^0.32.6"
   },
   "devDependencies": {
     "@babel/eslint-parser": "7.15.4",
